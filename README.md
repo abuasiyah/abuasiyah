@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I'm Sadak
 
-<!--
-**abuasiyah/abuasiyah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 About Me
 
-Here are some ideas to get you started:
+I’m a DevOps learner focused on building strong foundations in modern infrastructure, automation, and cloud technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 What I’m Working On
+
+Currently progressing through core DevOps modules:
+Linux → Bash → Git → Networking → Docker → AWS → Terraform → CI/CD → Kubernetes
+
+🛠 Tools & Technologies
+
+Linux, Bash, Git, Docker, AWS, Terraform, CI/CD pipelines, Kubernetes
+
+📫 Reach Me
+
+LinkedIn: https://www.linkedin.com/in/sadak-abdi-farah/
